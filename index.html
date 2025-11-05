@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fun Fact Generator</title>
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body class="bg-aurora">
+  <main class="container">
+    <header class="header">
+      <h1 class="brand">Fun Fact Generator</h1>
+      <p class="subtitle">Spark your day with a fresh fun fact.</p>
+    </header>
+
+    <section class="card" aria-live="polite" aria-atomic="true">
+      <p id="fact" class="fact">Press the button to get a fun fact!</p>
+      <div class="meta">
+        <span id="source" class="source" hidden></span>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="controls">
+        <label for="category" class="sr-only">Category</label>
+        <select id="category" class="select">
+          <option value="all" selected>All categories</option>
+          <option value="space">Space</option>
+          <option value="animals">Animals</option>
+          <option value="history">History</option>
+          <option value="science">Science</option>
+          <option value="nature">Nature</option>
+          <option value="food">Food</option>
+          <option value="tech">Tech</option>
+        </select>
+      </div>
+      <div class="actions">
+        <button id="favorite-toggle" class="btn" type="button" aria-pressed="false" aria-label="Save to favorites">★ Save</button>
+        <button id="new-fact" class="btn primary" type="button">New fact</button>
+        <a id="tweet-fact" class="btn link" href="#" target="_blank" rel="noopener">Tweet</a>
+      </div>
+    </div>
+
+    <section class="favorites" aria-labelledby="favorites-title">
+      <div class="favorites-header">
+        <h2 id="favorites-title">Favorites</h2>
+        <button id="clear-favorites" class="btn" type="button">Clear all</button>
+      </div>
+      <ul id="favorites-list" class="favorites-list" role="list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
